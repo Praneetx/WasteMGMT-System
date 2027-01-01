@@ -73,7 +73,7 @@ export default function Layout() {
               FW
             </span>
             <div>
-              <p className="text-sm font-semibold tracking-tight text-stone-900">FoodWasteOS</p>
+              <p className="text-sm font-semibold tracking-tight text-stone-900">WasteMGMT System</p>
               <p className="text-[11px] text-stone-500">Preparation intelligence</p>
             </div>
           </div>
@@ -126,7 +126,7 @@ export default function Layout() {
                 FW
               </span>
               <div>
-                <p className="text-sm font-semibold leading-tight">FoodWasteOS</p>
+                <p className="text-sm font-semibold leading-tight">WasteMGMT System</p>
                 <p className="text-[11px] leading-tight text-stone-500">
                   {me?.restaurant.name ?? "Your kitchen"}
                 </p>

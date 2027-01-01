@@ -1,4 +1,4 @@
-# FoodWasteOS — Frontend Guidelines
+# WasteMGMT System — Frontend Guidelines
 
 Conventions for the React SPA in `frontend/`. Follow these when adding pages, data fetches or
 components so the app stays consistent and the API contract stays in one place.
@@ -65,7 +65,7 @@ Rules:
 - If Supabase is configured and there is no session → render `LoginPage`.
 - If Supabase is not configured → demo mode; render routes directly with a banner from `Layout`.
 - Routes are nested under `Layout`; unknown paths redirect to `/`.
-- A 401 anywhere dispatches `foodwasteos:unauthorized`; `App` clears the session and shows the login
+- A 401 anywhere dispatches `wastemgmt-system:unauthorized`; `App` clears the session and shows the login
   screen with a session-expired notice.
 
 Adding a route:

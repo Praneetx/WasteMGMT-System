@@ -1,4 +1,4 @@
-# FoodWasteOS — Application Flow
+# WasteMGMT System — Application Flow
 
 How a user moves through the product, what the system does at each step, and how failures are
 handled. Screens are described in [04-frontend-guidelines.md](04-frontend-guidelines.md); the
@@ -50,14 +50,14 @@ flowchart TD
   C --> J
   J --> K[API client attaches Bearer token]
   K --> L{API responds 401?}
-  L -- Yes --> M[Dispatch foodwasteos:unauthorized]
+  L -- Yes --> M[Dispatch wastemgmt-system:unauthorized]
   M --> N[App clears session -> LoginPage]
   L -- No --> O[Normal render]
 ```
 
 Backend resolution:
 
-1. `AUTH_MODE=dev` → every request resolves to the demo tenant (`demo@foodwasteos.local`,
+1. `AUTH_MODE=dev` → every request resolves to the demo tenant (`demo@wastemgmt-system.local`,
    `Spice Route Kitchen`). The app refuses to start with dev auth in `staging`/`production`.
 2. `AUTH_MODE=supabase` → verify JWT (JWKS ES256/RS256, or HS256 secret for legacy projects),
    `aud` and `exp`; then look up the app `users` row by `sub`.

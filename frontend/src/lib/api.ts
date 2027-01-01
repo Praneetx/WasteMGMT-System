@@ -35,7 +35,7 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   const response = await fetch(`${API}${path}`, { ...init, headers });
 
   if (response.status === 401) {
-    window.dispatchEvent(new Event("foodwasteos:unauthorized"));
+    window.dispatchEvent(new Event("wastemgmt-system:unauthorized"));
   }
   if (!response.ok) {
     let detail = response.statusText;

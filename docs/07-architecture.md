@@ -1,4 +1,4 @@
-# FoodWasteOS — Architecture
+# WasteMGMT System — Architecture
 
 System-level view: boundaries, decisions, request flows, the forecasting engine, security and
 operations. Detailed contracts are in [05-backend-structure.md](05-backend-structure.md),

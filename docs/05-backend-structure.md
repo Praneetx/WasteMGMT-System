@@ -1,4 +1,4 @@
-# FoodWasteOS — Backend Structure
+# WasteMGMT System — Backend Structure
 
 How the FastAPI service is organised, which layer owns what, and the patterns to follow when adding
 endpoints or services. The database is covered in [06-database-schema.md](06-database-schema.md);

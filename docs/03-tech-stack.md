@@ -1,4 +1,4 @@
-# FoodWasteOS — Tech Stack
+# WasteMGMT System — Tech Stack
 
 Direct dependencies only, as pinned in the repository. Version ranges are declared in
 [backend/requirements.txt](../../backend/requirements.txt),

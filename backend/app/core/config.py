@@ -13,12 +13,12 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "FoodWasteOS API"
+    app_name: str = "WasteMGMT System API"
     app_version: str = "0.1.0"
     app_env: Literal["development", "test", "staging", "production"] = "development"
     api_prefix: str = "/api/v1"
 
-    database_url: str = "postgresql+psycopg://postgres:postgres@localhost:5432/foodwasteos"
+    database_url: str = "postgresql+psycopg://postgres:postgres@localhost:5432/wastemgmt-system"
     allowed_origins: str = "http://localhost:5173"
 
     # "dev" trusts a demo tenant and must never be enabled in production.

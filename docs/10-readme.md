@@ -1,4 +1,4 @@
-# FoodWasteOS
+# WasteMGMT System
 
 Preparation intelligence for restaurants: predicts tomorrow's demand per dish, recommends how much
 to prepare, and shows what that plan saves. Built for small and mid-sized kitchens — cloud kitchens,
@@ -104,7 +104,7 @@ pip install -r requirements-dev.txt
 cp ../.env.example ../.env
 
 # Postgres
-export DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/foodwasteos
+export DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/wastemgmt-system
 # ...or a zero-setup SQLite demo database
 export DATABASE_URL=sqlite+pysqlite:///./demo.db
 

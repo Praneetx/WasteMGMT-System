@@ -20,7 +20,7 @@ from sqlalchemy.orm import Session
 from app.core.security import CurrentUser
 from app.db.models import DailySale, FoodItem, FoodWaste, Restaurant, User
 
-DEMO_EMAIL = "demo@foodwasteos.local"
+DEMO_EMAIL = "demo@wastemgmt-system.local"
 DOW_FACTORS = [0.85, 0.88, 0.92, 0.98, 1.12, 1.25, 1.18]  # Mon..Sun
 
 DEMO_ITEMS = [

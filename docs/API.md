@@ -1,4 +1,4 @@
-# FoodWasteOS API contract (v1)
+# WasteMGMT System API contract (v1)
 
 Base URL: `/api/v1` · Auth: `Authorization: Bearer <supabase-jwt>` (scheduled jobs use
 `X-Cron-Secret`) · JSON only (except CSV upload)

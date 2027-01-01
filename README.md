@@ -1,4 +1,4 @@
-<h1 align="center">FoodWasteOS</h1>
+<h1 align="center">WasteMGMT System</h1>
 
 <p align="center">
   <strong>Predict tomorrow's demand per dish. Know how much to prepare. See what it saves.</strong>
@@ -40,7 +40,7 @@
 Food waste in restaurants usually comes from a guessing game: cook too little and you sell out,
 cook too much and food gets thrown away.
 
-**FoodWasteOS** is built for small and mid-sized kitchens — cloud kitchens, cafeterias and
+**WasteMGMT System** is built for small and mid-sized kitchens — cloud kitchens, cafeterias and
 single-outlet restaurants, starting with **Navi Mumbai**.
 
 - **Per-dish demand forecast** for tomorrow, with a prediction band and a measured confidence level.
@@ -171,7 +171,7 @@ pip install -r requirements-dev.txt
 cp ../.env.example ../.env   # or export the variables yourself
 
 # Choose one database:
-export DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/foodwasteos
+export DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/wastemgmt-system
 export DATABASE_URL=sqlite+pysqlite:///./demo.db     # zero-setup demo
 
 uvicorn app.main:app --reload --port 8000
@@ -260,7 +260,7 @@ CI (`.github/workflows/ci.yml`) runs pytest, `tsc --noEmit` and `vite build` on 
 ## Project layout
 
 ```
-FoodWasteOS/
+WasteMGMT-System/
 ├── backend/
 │   ├── app/
 │   │   ├── api/         # deps, v1 routers

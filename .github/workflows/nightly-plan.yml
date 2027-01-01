@@ -4,7 +4,7 @@ name: Nightly plan generation
 # before the kitchen opens. 20:30 UTC = 02:00 IST.
 #
 # Required repository secrets:
-#   API_URL      Base URL of the deployed API, e.g. https://foodwasteos-api.onrender.com
+#   API_URL      Base URL of the deployed API, e.g. https://wastemgmt-system-api.onrender.com
 #   CRON_SECRET  Same value as the API's CRON_SECRET environment variable
 
 on:

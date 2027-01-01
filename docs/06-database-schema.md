@@ -1,4 +1,4 @@
-# FoodWasteOS — Database Schema
+# WasteMGMT System — Database Schema
 
 Canonical DDL: [supabase/schema.sql](../../supabase/schema.sql). ORM mirror:
 [backend/app/db/models.py](../../backend/app/db/models.py). This document explains what is enforced
@@ -337,7 +337,7 @@ Use Postgres for anything involving real concurrency or date/timezone behaviour.
 `SEED_DEMO_DATA=true` with `APP_ENV=development` creates:
 
 - Restaurant **Spice Route Kitchen**, Navi Mumbai, `Asia/Kolkata`, INR, default cost 90.
-- User `demo@foodwasteos.local`, role owner.
+- User `demo@wastemgmt-system.local`, role owner.
 - 8 dishes: Chicken Biryani, Paneer Tikka, Veg Pulao, Butter Chicken, Dal Khichdi, Masala Dosa,
   Chole Bhature, Gulab Jamun — with batch sizes (5,4,5,5,5,2,4,10) and unit costs.
 - 77 days (offsets 76…0) of sales per dish with weekday factors, 7% promotions, deliberate

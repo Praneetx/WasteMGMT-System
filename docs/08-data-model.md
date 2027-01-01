@@ -1,4 +1,4 @@
-# FoodWasteOS — Data Model
+# WasteMGMT System — Data Model
 
 What each entity means, which invariants hold, and exactly how every displayed number is derived.
 Physical DDL is in [06-database-schema.md](06-database-schema.md); the ORM is

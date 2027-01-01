@@ -108,5 +108,5 @@ def sales_template() -> Response:
     return Response(
         content=CSV_TEMPLATE,
         media_type="text/csv",
-        headers={"Content-Disposition": 'attachment; filename="foodwasteos-sales-template.csv"'},
+        headers={"Content-Disposition": 'attachment; filename="wastemgmt-system-sales-template.csv"'},
     )

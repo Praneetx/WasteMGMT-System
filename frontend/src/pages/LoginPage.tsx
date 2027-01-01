@@ -28,7 +28,7 @@ export default function LoginPage({ notice }: { notice?: string }) {
             FW
           </span>
           <div>
-            <p className="text-lg font-semibold text-white">FoodWasteOS</p>
+            <p className="text-lg font-semibold text-white">WasteMGMT System</p>
             <p className="text-xs text-stone-400">Daily preparation intelligence</p>
           </div>
         </div>

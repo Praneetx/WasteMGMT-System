@@ -1,4 +1,4 @@
-# FoodWasteOS — Architecture
+# WasteMGMT System — Architecture
 
 Status: MVP foundation (v0.1) · Audience: solo developer / small team · Scope: first pilot restaurant in Navi Mumbai
 
@@ -6,7 +6,7 @@ Status: MVP foundation (v0.1) · Audience: solo developer / small team · Scope:
 
 ## 1. Product in one paragraph
 
-FoodWasteOS tells a restaurant **how much of each dish to prepare tomorrow**, based on its own historical
+WasteMGMT System tells a restaurant **how much of each dish to prepare tomorrow**, based on its own historical
 sales. The product is a *Daily Preparation Intelligence Engine*, not a restaurant management system: the
 restaurant keeps its existing workflow, uploads or enters sales, and gets a prep plan that balances
 availability against waste.
@@ -84,7 +84,7 @@ is sub-second at this scale.
 ## 5. Repository layout
 
 ```
-foodwasteos/
+WasteMGMT-System/
 ├── docs/
 │   ├── ARCHITECTURE.md          # this document
 │   └── API.md                   # endpoint contract + examples

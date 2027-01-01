@@ -1,4 +1,4 @@
-# FoodWasteOS — Product Requirements Document (PRD)
+# WasteMGMT System — Product Requirements Document (PRD)
 
 | | |
 |---|---|

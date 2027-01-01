@@ -39,12 +39,12 @@ export default function App() {
       void supabase?.auth.signOut({ scope: "local" });
       setSession(null);
     };
-    window.addEventListener("foodwasteos:unauthorized", handleUnauthorized);
+    window.addEventListener("wastemgmt-system:unauthorized", handleUnauthorized);
 
     return () => {
       active = false;
       listener.subscription.unsubscribe();
-      window.removeEventListener("foodwasteos:unauthorized", handleUnauthorized);
+      window.removeEventListener("wastemgmt-system:unauthorized", handleUnauthorized);
     };
   }, [queryClient]);
 

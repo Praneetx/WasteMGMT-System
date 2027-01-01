@@ -1,4 +1,4 @@
--- FoodWasteOS canonical schema (MVP v0.1)
+-- WasteMGMT System canonical schema (MVP v0.1)
 -- Apply in Supabase SQL editor or with psql. Idempotent.
 
 create extension if not exists pgcrypto;

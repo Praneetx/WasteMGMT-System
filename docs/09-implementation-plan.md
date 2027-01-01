@@ -1,4 +1,4 @@
-# FoodWasteOS — Implementation Plan
+# WasteMGMT System — Implementation Plan
 
 Current state, remaining work, and acceptance criteria. This plan is grounded in the code, not the
 original roadmap: every "done" item below was verified against the repository on 2026-11-16.
